@@ -1,0 +1,26 @@
+[
+  {
+    "authors": "Daniel Gottesman",
+    "title": "Stabilizer Codes and Quantum Error Correction",
+    "url": "https://arxiv.org/abs/quant-ph/9705052",
+    "relation": "Sections 3.2 and 5.4 give the stabilizer and measurement rules. Our conditional state is a normalized code projector, with erased outcomes averaged away."
+  },
+  {
+    "authors": "Beatrice Magni, Federico Gerbino, Xhek Turkeshi and Andrea De Luca",
+    "title": "Universal purification dynamics of monitored Clifford circuits",
+    "url": "https://arxiv.org/abs/2607.06683",
+    "relation": "The full-record death process descending from infinity is an existing result. Here missed records introduce births. The problem becomes first passage in a nonabsorbing process."
+  },
+  {
+    "authors": "Yucheng He and Todd A. Brun",
+    "title": "Correlation Buildup and Loss in Monitored Quantum Circuits with Forgetful Measurements",
+    "url": "https://arxiv.org/abs/2511.21866",
+    "relation": "Studies forgotten outcomes and correlation dynamics in spatially local Clifford circuits. The present global-axis assumption supplies an exact scalar Markov chain and a different endpoint."
+  },
+  {
+    "authors": "Guocheng Zhen et al.",
+    "title": "Quantum Trajectories: Ergodicity, Perturbative Dynamics, and Stationary Response",
+    "url": "https://arxiv.org/abs/2606.13470",
+    "relation": "Studies stationary fluctuations, rare excursions and reset conditions under Kraus dynamics. Here the observable is the first visit to conditional rank one in growing dimension."
+  }
+]
