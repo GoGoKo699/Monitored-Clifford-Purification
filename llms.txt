@@ -1,0 +1,13 @@
+# Waiting for a pure state with missing measurement records
+
+When does a monitored register first become certifiably pure if some measurement outcomes are erased? Random global Pauli monitoring has a record-loss crossover at 2⁻ⁿ, with a limiting birth and death process there and exponentially distributed waits of mean 2^(n²/2+O(n)) at fixed nonzero loss below one.
+
+Use README.md for the headline and qualifications. Follow the argument in this order.
+
+- science/chain.md — Tracking the conditional state. Derive the exact chain from Pauli algebra and implement the stopping rule.
+- science/wait.md — The mean and the loss crossover. Compute all first-passage means and the critical process from infinity.
+- science/rare.md — Why the long wait is exponential. Separate the rare eigenmode from all other passage times without assuming mixing.
+
+- learning/README.md and learning/MILESTONES.md — prerequisite translation, worked example and dependencies.
+- references/README.md and references/bibliography.json — source attribution and comparison limits.
+- verification/README.md and verification/check.py — reproducible finite diagnostics. Refer to the scientific proofs for general claims.
